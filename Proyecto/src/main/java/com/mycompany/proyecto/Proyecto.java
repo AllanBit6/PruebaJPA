@@ -1,0 +1,11 @@
+
+package com.mycompany.proyecto;
+import GUI.Ventana;
+
+
+public class Proyecto {
+    public static void main(String[] args) {
+        Ventana v = new Ventana();
+        v.setVisible(true);
+    }
+}
